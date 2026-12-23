@@ -1,0 +1,270 @@
+/* Minimal Light Academic Homepage Styles (inspired by yaoyao-liu/minimal-light & yongliang-wu.github.io) */
+
+.pub-row {
+  display: flex;
+  align-items: center;
+}
+
+.social-icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.35rem;
+  width: 2.35rem;
+  background-color: transparent;
+  color: #043361 !important;
+  border-radius: 100%;
+  text-align: center;
+  font-size: 1.18rem;
+  line-height: 1;
+  transition: transform 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.social-icons a:hover {
+  background-color: rgba(4, 51, 97, 0.06);
+  transform: scale(1.16);
+}
+
+email {
+  font-size: 13.5px;
+  font-family: "Ubuntu Mono", monospace;
+  color: #595959;
+}
+
+autocolor {
+  color: #595959;
+}
+
+.image {
+  border-radius: 0.35em;
+  border: 0;
+  display: inline-block;
+  position: relative;
+}
+
+.image.avatar {
+  border-radius: 100%;
+  margin-bottom: 0.65rem;
+}
+
+.image.avatar img {
+  border-radius: 100%;
+  width: 148px;
+  height: 148px;
+  object-fit: cover;
+  padding: 6px;
+  border: 1px solid rgba(4, 51, 97, 0.12);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.image.avatar img:hover {
+  transform: scale(1.02);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #043361;
+  line-height: 1.15;
+}
+
+h1 {
+  font-weight: 600;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 155%;
+  margin: 26px 0 14px;
+}
+
+section > h2:first-child {
+  margin-top: 2px;
+}
+
+h3, h4, h5, h6 {
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+p, ul, ol, table, pre, dl {
+  margin: 0 0 18px;
+}
+
+a {
+  color: #39c;
+  text-decoration: none;
+  transition: color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+a:hover {
+  color: #069;
+}
+
+strong {
+  color: #222;
+  font-weight: 600;
+}
+
+.wrapper {
+  width: 1020px;
+  margin: 0 auto;
+}
+
+header {
+  width: 240px;
+  float: left;
+  position: fixed;
+  -webkit-font-smoothing: subpixel-antialiased;
+  padding-top: 3.8em;
+  text-align: center;
+}
+
+header .meta-line {
+  display: block;
+  margin-bottom: 4px;
+}
+
+header .position-text {
+  font-size: 1.0rem;
+  color: #444;
+}
+
+header .affiliation-text {
+  font-size: 0.95rem;
+}
+
+header .email-line {
+  display: block;
+  margin-top: 6px;
+  margin-bottom: 16px;
+}
+
+section {
+  width: 705px;
+  float: right;
+  padding-top: 3.8em;
+  padding-bottom: 56px;
+}
+
+small {
+  font-size: 12px;
+  color: #777;
+}
+
+hr {
+  border: 0;
+  background: #e5e5e5;
+  height: 1px;
+  margin: 0 0 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+footer {
+  width: 240px;
+  float: left;
+  position: fixed;
+  bottom: 24px;
+  -webkit-font-smoothing: subpixel-antialiased;
+  text-align: center;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #20212b;
+    color: #dadbdf;
+  }
+
+  autocolor,
+  email,
+  header .position-text {
+    color: #dadbdf;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #3eb7f0;
+  }
+
+  a {
+    color: #3eb7f0;
+  }
+
+  a:hover {
+    color: #6bc8f5;
+  }
+
+  strong {
+    color: #eeeff0;
+  }
+
+  .social-icons a {
+    color: #3eb7f0 !important;
+  }
+
+  .social-icons a:hover {
+    background-color: rgba(62, 183, 240, 0.12);
+  }
+
+  .image.avatar img {
+    border-color: rgba(62, 183, 240, 0.25);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  }
+
+  small {
+    color: #9ba0ad;
+  }
+}
+
+/* Responsive */
+@media print, screen and (max-width: 1020px) {
+  div.wrapper {
+    width: auto;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  header, section, footer {
+    float: none;
+    position: static;
+    width: auto;
+  }
+
+  header {
+    padding-top: 2.2em;
+    padding-bottom: 1.2em;
+  }
+
+  section {
+    border-top: 1px solid #e5e5e5;
+    padding: 24px 0 40px;
+    margin: 0;
+  }
+
+  .image.avatar img {
+    width: 132px;
+    height: 132px;
+  }
+}
+
+@media print, screen and (max-width: 560px) {
+  .pub-row {
+    display: block;
+  }
+
+  body {
+    font-size: 15.5px;
+  }
+}

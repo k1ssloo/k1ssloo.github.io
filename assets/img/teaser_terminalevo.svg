@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" width="360" height="216">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f9fc"/>
+      <stop offset="100%" stop-color="#e8eff8"/>
+    </linearGradient>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#043361"/>
+    </marker>
+  </defs>
+  <rect width="360" height="216" fill="url(#bg2)"/>
+
+  <!-- Node 1: Terminal Env -->
+  <rect x="28" y="56" width="124" height="44" rx="7" fill="#ffffff" stroke="#043361" stroke-width="1.8"/>
+  <text x="90" y="75" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#043361" font-weight="700">$ Terminal Env</text>
+  <text x="90" y="91" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#53687e">Executable Tasks</text>
+
+  <!-- Node 2: Agent Rollouts -->
+  <rect x="208" y="56" width="124" height="44" rx="7" fill="#043361"/>
+  <text x="270" y="75" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#ffffff" font-weight="700">Agent Rollouts</text>
+  <text x="270" y="91" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#c7dcf4">Rate + Trajectories</text>
+
+  <!-- Node 3: LLM Env Editor -->
+  <rect x="208" y="136" width="124" height="44" rx="7" fill="#ffffff" stroke="#2d7dd2" stroke-width="1.8"/>
+  <text x="270" y="155" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#043361" font-weight="700">LLM Env Editor</text>
+  <text x="270" y="171" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#53687e">Frontier Refinement</text>
+
+  <!-- Node 4: Contract Verifier -->
+  <rect x="28" y="136" width="124" height="44" rx="7" fill="#edf4fc" stroke="#043361" stroke-width="1.8"/>
+  <text x="90" y="155" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#043361" font-weight="700">Contract Verifier</text>
+  <text x="90" y="171" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#53687e">Automated Quality Gate</text>
+
+  <!-- Loop Arrows -->
+  <line x1="152" y1="78" x2="204" y2="78" stroke="#043361" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <line x1="270" y1="100" x2="270" y2="132" stroke="#043361" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <line x1="208" y1="158" x2="156" y2="158" stroke="#043361" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <line x1="90" y1="136" x2="90" y2="104" stroke="#043361" stroke-width="1.8" marker-end="url(#arrow2)"/>
+
+  <!-- Bottom caption -->
+  <text x="180" y="201" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5b6d82" letter-spacing="0.4">Closed-Loop Environment Evolution at Capability Frontier</text>
+</svg>

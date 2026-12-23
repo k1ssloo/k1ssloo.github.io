@@ -1,135 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>k1ssloo | Personal Homepage</title>
-    <meta
-      name="description"
-      content="Private draft of k1ssloo's personal homepage."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
+    <title>Yishan Liu | Southeast University</title>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personal academic homepage of Yishan Liu, M.S. Student in Artificial Intelligence at PALM Lab, Southeast University.">
+    <meta name="keywords" content="Yishan Liu, Southeast University, PALM Lab, LLM, Post-Training, Reinforcement Learning, Synthetic Data, AI Agents">
+    <link rel="canonical" href="https://k1ssloo.github.io/">
+    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./assets/css/font.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/publications.css">
   </head>
   <body>
-    <div class="page-shell">
-      <aside class="sidebar">
-        <div class="profile-card">
-          <div class="status-pill">Private Draft</div>
-          <img class="avatar" src="./assets/avatar.png" alt="GitHub avatar for k1ssloo" />
-          <h1>k1ssloo</h1>
-          <p class="role">Developer · Research-oriented builder</p>
-          <p class="org">Draft profile based on current GitHub metadata</p>
+    <div class="wrapper">
+      <header>
+        <a class="image avatar" href="https://k1ssloo.github.io/">
+          <img src="./assets/img/avatar.jpg" alt="Yishan Liu" />
+        </a>
 
-          <div class="meta-list">
-            <a href="https://github.com/k1ssloo" target="_blank" rel="noreferrer">github.com/k1ssloo</a>
-            <span>Homepage repo: private for now</span>
+        <h1>Yishan Liu</h1>
+
+        <span class="meta-line position-text">M.S. Student</span>
+        <span class="meta-line affiliation-text"><autocolor>PALM Lab, Southeast University</autocolor></span>
+        <span class="email-line"><email>LiuYishanO.o[AT]gmail.com</email></span>
+
+        <div class="social-icons">
+          <a href="https://scholar.google.com/citations?user=yszPNxUAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
+            <i class="ai ai-google-scholar" style="font-size:1.3rem;"></i>
+          </a>
+          <a href="https://github.com/k1ssloo" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:LiuYishanO.o@gmail.com" title="Email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </header>
+
+      <section>
+        <h2 id="about-me">About Me</h2>
+        <p>
+          I am a Master's student in Artificial Intelligence at the <strong>PALM Lab</strong> (Pattern Learning and Mining Lab), <strong>Southeast University</strong>. Previously, I received my B.Eng. in Computer Science (Honors Program, Rank: 6/20) from the School of Computer Science and Engineering, Southeast University in June 2026.
+        </p>
+        <p>
+          My research and engineering interests focus on <strong>LLM Post-Training (SFT &amp; RL)</strong>, <strong>Data-Centric AI</strong>, <strong>Synthetic Data &amp; Executable Environment Evolution</strong>, and <strong>Terminal / Scientific AI Agents</strong>. I have interned at <strong>Rewind Science</strong> (Data Synthesis Pipeline Lead) and <strong>Shopee</strong> (Multimodal LLM Engineer Intern). Feel free to reach out via email if you would like to discuss research, data pipelines, or potential collaborations.
+        </p>
+
+        <h2 id="news">News</h2>
+        <div class="news-scroll" aria-label="News archive">
+          <ul class="news-list">
+            <li class="news-item">
+              <span class="news-date">Dec. 2026</span>
+              <span class="news-text">📝 Submitted <strong>TerminalEvo</strong> (First Author) to ICML 2027.</span>
+            </li>
+            <li class="news-item">
+              <span class="news-date">Sep. 2026</span>
+              <span class="news-text">🎓 Started my M.S. in Artificial Intelligence at PALM Lab, Southeast University.</span>
+            </li>
+            <li class="news-item">
+              <span class="news-date">Sep. 2026</span>
+              <span class="news-text">💻 Joined <strong>Rewind Science</strong> as Data Synthesis Pipeline Lead (Remote).</span>
+            </li>
+            <li class="news-item">
+              <span class="news-date">2026</span>
+              <span class="news-text">🎉 Our paper <strong>Towards On-Policy SFT</strong> (Co-first Author) is accepted by <strong>ICML 2026</strong>!</span>
+            </li>
+            <li class="news-item">
+              <span class="news-date">Jun. 2026</span>
+              <span class="news-text">🎓 Graduated from Southeast University (CS Honors Program, Rank 6/20).</span>
+            </li>
+            <li class="news-item">
+              <span class="news-date">Oct. 2025</span>
+              <span class="news-text">💻 Joined <strong>Shopee</strong> (Shanghai) as a Multimodal LLM Engineer Intern.</span>
+            </li>
+          </ul>
+        </div>
+
+        <h2 id="publications">Publications</h2>
+        <div class="publications" id="publications-list">
+          <ol class="bibliography">
+            <li>
+              <div class="pub-row">
+                <div class="abbr">
+                  <img src="./assets/img/teaser_onpolicy_sft.svg" class="teaser" alt="Towards On-Policy SFT diagram" />
+                  <abbr class="badge">ICML 2026</abbr>
+                </div>
+                <div class="pub-content">
+                  <div class="title">
+                    <a href="https://arxiv.org/abs/2602.12222" target="_blank" rel="noopener noreferrer">Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training</a>
+                  </div>
+                  <div class="author">
+                    Miaosen Zhang*, <strong>Yishan Liu*</strong>, Shuxia Lin, Xu Yang, Qi Dai, Chong Luo, Weihao Jiang, Peng Hou, Anxiang Zeng, Xin Geng, Baining Guo
+                  </div>
+                  <div class="periodical">
+                    <em>International Conference on Machine Learning (ICML), 2026.</em>
+                  </div>
+                  <div class="links">
+                    <a href="https://arxiv.org/abs/2602.12222" class="btn" role="button" target="_blank" rel="noopener noreferrer">PDF</a>
+                    <a href="https://github.com/zhangmiaosen2000/Towards-On-Policy-SFT" class="btn" role="button" target="_blank" rel="noopener noreferrer">Code</a>
+                    <span class="pub-note">Distribution Discriminant Theory &amp; on-policy data re-alignment for SFT.</span>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-row">
+                <div class="abbr">
+                  <img src="./assets/img/teaser_terminalevo.svg" class="teaser" alt="TerminalEvo diagram" />
+                  <abbr class="badge badge-review">Preprint</abbr>
+                </div>
+                <div class="pub-content">
+                  <div class="title">
+                    <a href="https://openreview.net/pdf?id=1q3Qd2E7zC" target="_blank" rel="noopener noreferrer">TerminalEvo: Evolving Environments at the Capability Frontier of Terminal Agents</a>
+                  </div>
+                  <div class="author">
+                    <strong>Yishan Liu</strong> et al. (First Author)
+                  </div>
+                  <div class="periodical">
+                    <em>Under Review at ICML 2027.</em>
+                  </div>
+                  <div class="links">
+                    <a href="https://openreview.net/pdf?id=1q3Qd2E7zC" class="btn" role="button" target="_blank" rel="noopener noreferrer">OpenReview</a>
+                    <span class="pub-note">Closed-loop synthetic environment evolution aligned to agent capability frontiers.</span>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <h2 id="experience">Experience</h2>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-org">Rewind Science</span>
+              <span class="timeline-date">Sep. 2026 – Dec. 2026 · Remote</span>
+            </div>
+            <div class="timeline-role">Data Synthesis Pipeline Lead (Intern)</div>
+            <p class="timeline-desc">
+              Led the end-to-end data synthesis pipeline for verifiable, high-difficulty scientific RL environments delivered to ByteDance and Tencent, and contributed to frontier scientific benchmark construction.
+            </p>
           </div>
 
-          <div class="sidebar-note">
-            This version is intentionally private. The site is prepared for GitHub
-            Pages later, but Pages is not enabled yet.
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-org">Shopee</span>
+              <span class="timeline-date">Oct. 2025 – Feb. 2026 · Shanghai, China</span>
+            </div>
+            <div class="timeline-role">Multimodal LLM Engineer Intern</div>
+            <p class="timeline-desc">
+              Built automated ingestion, cleaning, deduplication, and rule/model-assisted stratified filtering pipelines for reasoning corpora; improved SFT data weighting, curriculum scheduling, and self-bootstrapping off-policy masking for RL.
+            </p>
           </div>
         </div>
-      </aside>
 
-      <main class="content">
-        <section class="hero">
-          <p class="eyebrow">Personal Homepage</p>
-          <h2>A clean academic-style profile, adapted into a private portfolio draft.</h2>
-          <p class="lead">
-            This page is modeled after a minimal academic homepage layout, but the
-            content is tailored to your current GitHub presence instead of copied
-            from the reference site. It is a safe starting point you can expand
-            with your real bio, CV, papers, and links later.
-          </p>
-        </section>
-
-        <section class="panel">
-          <h3>About</h3>
-          <p>
-            You currently expose limited public profile metadata on GitHub, so this
-            draft keeps the introduction factual and conservative. The structure is
-            ready for a stronger professional summary, research interests, education
-            history, and contact links once you decide what should be public.
-          </p>
-          <p>
-            The visual treatment follows the reference site's left-profile and
-            right-content composition, while using a warmer palette, updated
-            typography, and a clearer project-first narrative.
-          </p>
-        </section>
-
-        <section class="panel">
-          <div class="section-head">
-            <h3>Selected Projects</h3>
-            <span>from your current GitHub footprint</span>
+        <h2 id="education">Education</h2>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-org">Southeast University</span>
+              <span class="timeline-date">Sep. 2026 – Present · Nanjing, China</span>
+            </div>
+            <div class="timeline-role">M.S. in Artificial Intelligence, PALM Lab (Pattern Learning and Mining Lab)</div>
           </div>
 
-          <article class="project">
-            <div class="project-tag">JavaScript</div>
-            <h4>
-              <a href="https://github.com/k1ssloo/seu_software_project" target="_blank" rel="noreferrer">
-                seu_software_project
-              </a>
-            </h4>
-            <p>
-              A hotel-booking system course project. This is the strongest public
-              project signal currently visible on your profile and works well as a
-              starter item on a personal homepage.
-            </p>
-          </article>
-
-          <article class="project">
-            <div class="project-tag">Jupyter Notebook</div>
-            <h4>
-              <a href="https://github.com/k1ssloo/M2IB" target="_blank" rel="noreferrer">
-                M2IB
-              </a>
-            </h4>
-            <p>
-              Code for a vision-language research project on multimodal information
-              bottleneck attribution. This adds a research-facing dimension to the
-              homepage and fits the reference layout well.
-            </p>
-          </article>
-
-          <article class="project">
-            <div class="project-tag">Private Work</div>
-            <h4>3D_RTPT</h4>
-            <p>
-              Your recent private Python work suggests an active development stream.
-              It is represented here without exposing repository details or links.
-            </p>
-          </article>
-        </section>
-
-        <section class="panel two-column">
-          <div>
-            <h3>What To Add Next</h3>
-            <ul class="clean-list">
-              <li>Your real name and one-line professional identity.</li>
-              <li>A short biography with institution, lab, or team.</li>
-              <li>CV, email, Google Scholar, and other external links.</li>
-              <li>Publications, awards, talks, or selected writing.</li>
-            </ul>
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-org">Southeast University</span>
+              <span class="timeline-date">Aug. 2022 – Jun. 2026 · Nanjing, China</span>
+            </div>
+            <div class="timeline-role">B.Eng. in Computer Science (Honors Program) · Rank: 6/20</div>
           </div>
-          <div>
-            <h3>Publication-Ready Later</h3>
-            <ul class="clean-list">
-              <li>The repository name already matches GitHub user-site conventions.</li>
-              <li>This draft is static HTML and can be served directly by Pages.</li>
-              <li>Once you want it public, enable Pages for the default branch.</li>
-              <li>At that point, we can replace placeholders with final content.</li>
-            </ul>
-          </div>
-        </section>
-      </main>
+        </div>
+
+        <div class="site-footer-note">
+          <p><small>Inspired by the <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener noreferrer">Minimal Light</a> academic theme.</small></p>
+        </div>
+      </section>
     </div>
   </body>
 </html>
